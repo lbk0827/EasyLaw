@@ -280,7 +280,7 @@ function downloadResult() {
   const blob = new Blob([latestResultText], { type: "text/plain;charset=utf-8" });
   const link = document.createElement("a");
   link.href = URL.createObjectURL(blob);
-  link.download = "판례번역기_분석결과.txt";
+  link.download = "이지로_분석결과.txt";
   link.click();
   URL.revokeObjectURL(link.href);
   showToast("텍스트 파일을 저장했습니다.");
